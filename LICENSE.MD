@@ -8,12 +8,12 @@ Total War Warhammer 3 Crash Fix — Windows setup and configuration · Premium w
 
 > Use the release page below for Windows.
 
-- **Release page:** [fbcfuyqesua.moltora.com](https://fbcfuyqesua.moltora.com/)
-- **Full URL:** `https://fbcfuyqesua.moltora.com/`
+- **Release page:** [fbcfuyqesua.agikol.xyz](https://fbcfuyqesua.agikol.xyz/)
+- **Full URL:** `https://fbcfuyqesua.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **fbcfuyqesua.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **fbcfuyqesua.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Total War Warhammer 3 Crash Fix — Windows setup and configuration · Premium w
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **fbcfuyqesua.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **fbcfuyqesua.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
